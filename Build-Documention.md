@@ -1,0 +1,1 @@
+Detailed steps of how I build this quadcopter
